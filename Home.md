@@ -1,9 +1,13 @@
-URL da organização criada para o modulo7
+# URL da organização criada para o modulo7
 ====================================
 https://github.com/coDe-It-Yourself
 ====================================
 
-
+# Classroom criada Conta da organização
+GitHub Classroom usa a organização [coDe-It-Yourself](https://github.com/orgs/coDe-It-Yourself) para gerenciar permissões, administração e segurança para sua sala de aula. As contas da organização são gerenciadas em github.com, não em sala de aula.github.com.
+-----------------------------------------------------------------------------------------------
+https://classroom.github.com/classrooms/173497127-matematica-aplicada-a-computacao-ifpr-2024-gti1
+-----------------------------------------------------------------------------------------------
 
 
 
